@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sébastien Lemyre</title>
+<meta name="description" content="Sébastien Lemyre, designer web et graphique, photographe et voyageur.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23d4ff2a'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial Black,Arial' font-weight='900' font-size='30' fill='%230e0e10'%3ES.%3C/text%3E%3C/svg%3E">
+<script>
+  document.documentElement.classList.add('js');
+  /* filet de sécurité : si un script ne charge pas, on ne reste jamais bloqué sur l'écran de chargement */
+  setTimeout(function () { if (window.__sebBoot) return; var l = document.getElementById('loader'); if (l) l.remove(); document.documentElement.classList.remove('js'); }, 9000);
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__strips"><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="loader__inner">
+    <span class="loader__name">SEB.</span>
+    <span class="loader__count" id="count">0</span>
+  </div>
+</div>
+
+<div class="cursor" id="cursor" aria-hidden="true">
+  <div class="cursor__ring" id="ring"><span id="cursorLabel"></span></div>
+  <div class="cursor__dot" id="dot"></div>
+</div>
+
+<header class="nav">
+  <a class="nav__logo" href="#accueil">SEB.</a>
+  <nav class="nav__links" aria-label="Sections">
+    <a href="#web">Web</a><a href="#design">Design</a><a href="#photos">Photos</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ACCUEIL -->
+  <section class="hero" id="accueil">
+    <figure class="hero__face"><img src="img/portrait-blue.jpg" alt="Portrait de Sébastien Lemyre" width="1600" height="1066"></figure>
+    <div class="hero__top">
+      <div>
+        <p class="hero__intro">Designer web et graphique, photographe et voyageur.</p>
+        <a class="hero__cta" href="#salut">Voir mes réalisations
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15m0 0-6-6m6 6 6-6" fill="none" stroke="currentColor" stroke-width="3"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="badge" aria-hidden="true">
+      <svg viewBox="0 0 200 200">
+        <defs><path id="circ" d="M100 100m-80 0a80 80 0 1 1 160 0a80 80 0 1 1-160 0"/></defs>
+        <text><textPath href="#circ" textLength="500" lengthAdjust="spacing">SEB. ✶ DESIGN ✶ PHOTO ✶ VOYAGE ✶ </textPath></text>
+      </svg>
+      <span class="badge__core">S.</span>
+    </div>
+    <h1 class="hero__title xl" aria-label="Sébastien Lemyre">
+      <span class="hero__line" aria-hidden="true">Sébastien</span>
+      <span class="hero__line hero__line--2" aria-hidden="true">Lemyre</span>
+    </h1>
+  </section>
+
+  <div class="tapes" aria-hidden="true">
+    <div class="tape tape--b"><div class="tape__row" data-tape="b"></div></div>
+    <div class="tape tape--a"><div class="tape__row" data-tape="a"></div></div>
+  </div>
+
+  <!-- SALUT -->
+  <section class="salut" id="salut">
+    <h2 class="salut__hi xl squeeze" aria-label="Salut!"><span class="ln">Salut!</span></h2>
+    <p class="salut__text" id="salutText">Je suis un designer <span class="pill"><img src="img/design/sm/d33.jpg" alt=""></span>, photographe <span class="pill"><img src="img/photos/sm/p30.jpg" alt=""></span> et voyageur <span class="pill"><img src="img/photos/sm/p05.jpg" alt=""></span>. Je visite notre planète pour remplir mon esprit d'énergie créative, pour mieux m'inspirer et concevoir.</p>
+    <div class="trail" aria-hidden="true"></div>
+    <ul class="index">
+      <li><a href="#web" data-preview="web"><span class="index__name">Design web</span><span class="index__meta">UX/UI, 15 projets</span></a></li>
+      <li><a href="#design" data-preview="design"><span class="index__name">Design graphique</span><span class="index__meta">39 créations</span></a></li>
+      <li><a href="#photos" data-preview="photos"><span class="index__name">Photographie de voyage</span><span class="index__meta">33 photos</span></a></li>
+    </ul>
+  </section>
+  <div class="preview" id="preview" aria-hidden="true"><img src="img/web/altitube.png" alt=""></div>
+
+  <!-- WEB : défilement horizontal -->
+  <section class="web" id="web">
+    <div class="web__track" id="webTrack">
+      <div class="web__intro">
+        <h2 class="title xl" data-reveal aria-label="Design web"><span class="ln">Design</span><span class="ln">web</span></h2>
+        <p>UX/UI. Des sites pensés pour l'écran d'ordinateur et pour le téléphone.</p>
+        <p class="web__hint">Continue de défiler
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m0 0-6-6m6 6-6 6" fill="none" stroke="currentColor" stroke-width="3"/></svg>
+        </p>
+      </div>
+    </div>
+    <div class="web__bar"><i id="webBar"></i></div>
+  </section>
+
+  <section class="more">
+    <div class="more__head">
+      <h3 class="xl" data-reveal aria-label="Et plusieurs autres"><span class="ln">Et plusieurs autres</span></h3>
+      <p>D'autres maquettes de sites web. Un clic pour agrandir.</p>
+    </div>
+    <div class="more__grid" id="moreGrid"></div>
+  </section>
+
+  <!-- DESIGN : le mur -->
+  <section class="design" id="design">
+    <div class="design__head">
+      <h2 class="title xl" data-reveal aria-label="Design graphique"><span class="ln">Design</span><span class="ln">graphique</span></h2>
+      <div>
+        <p>Logos, affiches, magazines et identités visuelles. Attrape-les, lance-les, empile-les. Un clic pour agrandir.</p>
+        <div class="ctrl" role="group" aria-label="Disposition du mur">
+          <button class="btn" id="btnChaos" type="button" aria-pressed="false">Chaos</button>
+          <button class="btn" id="btnGrid" type="button" aria-pressed="true">Ranger</button>
+        </div>
+      </div>
+    </div>
+    <div class="wall is-grid" id="wall"></div>
+  </section>
+
+  <!-- PHOTOS : tunnel 3D -->
+  <section class="photos" id="photos">
+    <div class="tunnel" id="tunnel">
+      <div class="tunnel__copy">
+        <p class="tunnel__line">Je visite notre planète</p>
+        <p class="tunnel__line">pour remplir mon esprit d'énergie créative</p>
+        <p class="tunnel__line">pour mieux m'inspirer et concevoir.</p>
+        <h2 class="tunnel__title xl">Photographie<br>de voyage</h2>
+      </div>
+      <p class="tunnel__hint">Défile pour voyager</p>
+    </div>
+    <div class="pano">
+      <img src="img/photos/p06.jpg" alt="Panorama de montagnes autour d'un lac" width="3200" height="920" loading="lazy">
+      <p class="pano__word xl" aria-hidden="true">Planète</p>
+    </div>
+    <div class="gallery">
+      <div class="gallery__head">
+        <h3 class="xl" data-reveal aria-label="Toutes les photos"><span class="ln">Toutes les photos</span></h3>
+        <p>Plages, glaciers, phares, forêts et couchers de soleil. Un clic pour voir en grand.</p>
+      </div>
+      <div class="cols" id="gallery"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <p class="contact__kicker">Il manque une info? Un projet en tête?</p>
+    <h2 class="contact__title xl squeeze" aria-label="Écris-moi"><span class="ln">Écris-moi</span></h2>
+    <div class="contact__row">
+      <a class="magnet" id="magnet" href="mailto:sebasslemyre@gmail.com?subject=Contact" data-cursor="Go"><span>Écrire</span></a>
+      <div class="contact__mail">
+        <span id="mail">sebasslemyre@gmail.com</span>
+        <button class="btn" id="copy" type="button">Copier</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>Sébastien Lemyre, designer, photographe et voyageur. © <span id="year">2026</span></span>
+  <a href="#accueil">Haut de page ↑</a>
+</footer>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Image agrandie">
+  <button class="lb__btn lb__close" id="lbClose" type="button">Fermer</button>
+  <button class="lb__btn" id="lbPrev" type="button" aria-label="Image précédente">←</button>
+  <figure class="lb__fig"><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb__btn" id="lbNext" type="button" aria-label="Image suivante">→</button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/InertiaPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
